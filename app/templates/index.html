@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flask App</title>
+
+    <style>
+        body {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            text-align: center;
+            background: rgba(0,0,0,0.2);
+            padding: 40px;
+            border-radius: 15px;
+        }
+
+        .hostname {
+            margin-top: 15px;
+            font-size: 1.2rem;
+            color: #ffd700;
+        }
+
+        .btn {
+            margin-top: 20px;
+            padding: 10px 20px;
+            border-radius: 25px;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>🚀 Sample App is  Running on the local VM</h1>
+    <p>Your app is live!</p>
+
+    <!-- 🔥 Hostname Display -->
+    <div class="hostname">
+        Server Hostname: <strong>{{ hostname }}</strong>
+    </div>
+
+    <button class="btn" onclick="location.reload()">Refresh</button>
+</div>
+
+</body>
+</html>
